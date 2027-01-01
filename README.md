@@ -198,6 +198,7 @@ async with Salamoonder(api_key, base_url=None, impersonate=None) as client:
 ## Supported Captcha Types
 
 - `KasadaCaptchaSolver`
+- `VercelBotIDSolver`
 - `KasadaPayloadSolver`
 - `AkamaiWebSensorSolver`
 - `AkamaiSBSDSolver`

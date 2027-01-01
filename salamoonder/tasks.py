@@ -26,6 +26,7 @@ class Tasks:
             
         Supported task types:
             - KasadaCaptchaSolver: Requires pjs_url, optional cd_only
+            - VercelBotIDSolver: Requires script_url, user_agent
             - KasadaPayloadSolver: Requires url, script_content; optional script_url
             - Twitch_PublicIntegrity: Requires access_token, proxy; optional device_id, client_id
             - IncapsulaReese84: Requires website, submit_payload
@@ -52,6 +53,10 @@ class Tasks:
         if task_type == "KasadaCaptchaSolver":
             task["pjs"] = kwargs.get("pjs_url")
             task["cdOnly"] = kwargs.get("cd_only")
+
+        if task_type == "VercelBotIDSolver":
+            task["script_url"] = kwargs.get("script_url")
+            task["user_agent"] = kwargs.get("user_agent")
 
         if task_type == "KasadaPayloadSolver":
             task["url"] = kwargs.get("url")
